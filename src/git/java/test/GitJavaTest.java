@@ -4,6 +4,7 @@
  */
 package git.java.test;
 
+import java.util.Random;
 import java.util.Scanner;
 
 /**
@@ -12,32 +13,25 @@ import java.util.Scanner;
  */
 public class GitJavaTest {
 
- 
-/**
- *
- * @author emili
- */
 
+
+ 
  
     /**
      * @param args the command line arguments
      */
+public class JeuMystere {
+
     public static void main(String[] args) {
- 
-        //Initialisation des variables
-        String pseudo1;                                //Pseudo du joueur
-        String pseudo2;
- 
-        Scanner sc = new Scanner(System.in);
-        
-        // Choix du mode de jeu
-        System.out.println("Voulez-vous jouer contre l'ordinateur ? 1 = oui, 2 = non (deux joueurs humains)");
-        String mode = sc.nextLine().trim();
-        while (!mode.equals("1") && !mode.equals("2")) {
-            System.out.println("Erreur, tapez 1 ou 2 : ");
-            mode = sc.nextLine().trim();
-        }
-        boolean contreIA = mode.equals("1");
-    }
-    
-}
+
+        Scanner clavier = new Scanner(System.in);
+        Random hasard = new Random();
+
+        int mystere = hasard.nextInt(100) + 1;
+        int nombre = 0;
+        int essais = 0;
+
+        System.out.println("Bienvenue dans le jeu !");
+        System.out.println("Devine le nombre entre 1 et 100.");
+        System.out.println("Tu as 10 essais.");
+    }}}
