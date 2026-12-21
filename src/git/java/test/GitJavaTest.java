@@ -20,7 +20,7 @@ public class GitJavaTest {
     /**
      * @param args the command line arguments
      */
-public class JeuMystere {
+
 
     public static void main(String[] args) {
 
@@ -34,4 +34,20 @@ public class JeuMystere {
         System.out.println("Bienvenue dans le jeu !");
         System.out.println("Devine le nombre entre 1 et 100.");
         System.out.println("Tu as 10 essais.");
-    }}}
+    
+        while (nombre != mystere && essais < 10) {
+
+            System.out.print("Entre un nombre : ");
+            nombre = clavier.nextInt();
+            essais++;
+
+            if (nombre < mystere) {
+                System.out.println("C'est plus grand !");
+                } else if (nombre > mystere) {
+                    System.out.println("C'est plus petit !");
+                } else {
+                    System.out.println("Bravo, tu as gagne !");
+                    System.out.println("Nombre d'essais : " + essais);
+                }}
+
+}}
