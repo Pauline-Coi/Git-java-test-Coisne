@@ -50,4 +50,14 @@ public class GitJavaTest {
                     System.out.println("Nombre d'essais : " + essais);
                 }}
 
-}}
+
+ System.out.println("Essais restants : " + (10 - essais));
+        
+
+        if (nombre != mystere) {
+            System.out.println("Perdu !");
+            System.out.println("Le nombre etait : " + mystere);
+        }
+
+        clavier.close();
+    }}
